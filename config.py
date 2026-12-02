@@ -8,7 +8,7 @@ APP_URL = os.environ.get("APP_URL", "https://perific-timrapport.up.railway.app")
 # Miljövariabel (REPORTERS_JSON) har prioritet — bekvämt för att lägga till folk
 # utan att deploya om.
 #
-# Format: [{"name": "Tomas Ö", "slack_id": "U0123456"}, ...]
+# Format: [{"name": "Namn Namn", "slack_id": "U0123456"}, ...]
 
 _reporters_json = os.environ.get("REPORTERS_JSON")
 
