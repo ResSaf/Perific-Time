@@ -44,7 +44,7 @@
 ## v1.0.0 — 2026-04-13
 - Initial deploy on Railway
 - FastAPI backend + PostgreSQL
-- Weekly time report form (Gustav's original design)
+- Weekly time report
 - Slack DM reminders via APScheduler
 - Personal links with ?uid= pre-filling name
 - CSV export
